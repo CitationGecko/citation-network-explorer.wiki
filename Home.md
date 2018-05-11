@@ -1,4 +1,4 @@
-Welcome to the citation-network-explorer wiki!
+Welcome to the Citation Gecko wiki!
 
 # Starting the app
 
@@ -12,6 +12,14 @@ Welcome to the citation-network-explorer wiki!
 
 Note: You have to provide an API key for Microsoft Academic service in `public/apikeys.js` in the format of `{ key: 'qwertyuiop' }`. 
 
+
+# API
+
+Citation Gecko exposes an API that serves the data used to drive the visualisations.
+
+Currently visible endpoints:
+
+- `/api/v1/getCitedBy?doi=...`
 
 # Data
 
@@ -31,3 +39,4 @@ Going forward this will use a file with incremental changes (to be executed with
 
 The ingest process is kicked off by running `node dynamo/ingestData.js`.
 
+The process chunks the data to be imported into batches of 25 in order to send as many data rows at once as AWS will allow.
