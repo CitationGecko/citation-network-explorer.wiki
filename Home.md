@@ -55,9 +55,10 @@ This data is accessible via `/api/v1/getCitedBy` endpoint.
 
 ## Ingest process
 
-The ingest process depends on a tsv file (provided as part of eLife Innovation Sprint 2018).
+The ingest process depends on a tsv file with data dump from CrossRef
+(provided as part of eLife Innovation Sprint 2018).
 Going forward this will use a file with incremental changes (to be executed with a cron job).
 
-The ingest process is kicked off by running `node dynamo/ingestData.js`.
+The ingest process is located in its own repository: https://github.com/CitationGecko/crossref-importer
 
 The process chunks the data to be imported into batches of 25 in order to send as many data rows at once as AWS will allow.
