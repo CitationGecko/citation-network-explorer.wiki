@@ -38,8 +38,8 @@ Currently visible endpoints:
 
 - **GET** `/api/v1/getCitedBy?doi={articleDOI}`
 - **GET** `/api/v1/query/oadoi?doi={articleDOI}`
-- **POST** `/api/v1/query/microsoft` (proxies the request to MAG service)
-- **POST** `/api/v1/query/occ` (proxies the request to OCC Sparql service)
+- **POST** `/api/v1/query/microsoft/search` (proxies the request to MAG service)
+- **POST** `/api/v1/query/occ/sparql` (proxies the request to OCC Sparql service)
 
 
 # Data
@@ -55,7 +55,7 @@ This data is accessible via `/api/v1/getCitedBy` endpoint.
 
 ## Ingest process
 
-The ingest process depends on a tsv file with data dump from CrossRef
+The ingest process depends on a tsv file with CrossRef data dump
 (provided as part of eLife Innovation Sprint 2018).
 Going forward this will use a file with incremental changes (to be executed with a cron job).
 
