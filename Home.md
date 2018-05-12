@@ -17,7 +17,9 @@ You have to provide an API key for Microsoft Academic service.
 You can do that by setting an environment variable `API_KEY_MICROSOFT` when running the application.
 
 **Example (Linux/Mac):**
-`API_KEY_MICROSOFT=qwerty1234567890 node server.js`,
+```
+API_KEY_MICROSOFT=qwerty1234567890 node server.js
+```
 
 **Example (Windows):**
 ```
