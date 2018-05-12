@@ -10,8 +10,20 @@ Welcome to the Citation Gecko wiki!
 
 4. The application is running at `http://localhost:3000`
 
-Note: You have to provide an API key for Microsoft Academic service in `public/apikeys.js` in the format of `{ key: 'qwertyuiop' }`. 
 
+# Config / credentials
+
+You have to provide an API key for Microsoft Academic service.
+You can do that by setting an environment variable `API_KEY_MICROSOFT` when running the application.
+
+**Example (Linux/Mac):**
+`API_KEY_MICROSOFT=qwerty1234567890 node server.js`,
+
+**Example (Windows):**
+```
+set API_KEY_MICROSOFT=qwerty1234567890
+node server.js
+```
 
 # API
 
