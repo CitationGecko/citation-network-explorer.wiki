@@ -27,13 +27,20 @@ set API_KEY_MICROSOFT=qwerty1234567890
 node server.js
 ```
 
+You will also need to have your AWS keys specified in `~/.aws/credentials` in order to connect to DynamoDB.
+
+
 # API
 
 Citation Gecko exposes an API that serves the data used to drive the visualisations.
 
 Currently visible endpoints:
 
-- `/api/v1/getCitedBy?doi=...`
+- **GET** `/api/v1/getCitedBy?doi={articleDOI}`
+- **GET** `/api/v1/query/oadoi?doi={articleDOI}`
+- **POST** `/api/v1/query/microsoft` (proxies the request to MAG service)
+- **POST** `/api/v1/query/occ` (proxies the request to OCC Sparql service)
+
 
 # Data
 
@@ -43,7 +50,7 @@ That data is then inserted into a DynamoDB table with two columns: `citeTo` and 
 
 `citeFrom` indicates the document that's citing a `citeTo` document.
 
-Note: You will need to have your AWS keys specified in `~/.aws/credentials`.
+This data is accessible via `/api/v1/getCitedBy` endpoint.
 
 
 ## Ingest process
