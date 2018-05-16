@@ -10,7 +10,7 @@ This page lists the future development plans.
 # TODO - App infrastructure
 
 - ~Use environment variables for app configuration~
-- Set up Cloudflare DNS
+- ~Set up Cloudflare DNS
 - Fully scripted deployment with Terraform
 - Manage deployed app process with PM2 / Keymetrics
 
